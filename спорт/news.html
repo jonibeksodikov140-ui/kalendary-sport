@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости и турниры — SPORT CLUB</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="adsense.js" defer></script>
+</head>
+<body>
+  <header class="shell">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">↗</span>Sport Club</a>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="index.html#directions">Направления</a>
+        <a href="calendar.html">Календарь</a>
+        <a href="news.html">Новости</a>
+        <a href="index.html#about">О клубе</a>
+        <a href="index.html#contacts">Контакты</a>
+        <button class="account-button" type="button" data-open-admin>Войти</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="news-hero shell">
+      <div class="eyebrow">Жизнь клуба</div>
+      <h1>Новости<br><em>и турниры</em></h1>
+      <p>Истории, результаты и расписание соревнований SPORT CLUB.</p>
+      <a class="button primary" href="calendar.html">Календарь турниров <span>↗</span></a>
+    </section>
+    <section class="section shell">
+      <div class="section-head">
+        <h2>Последние новости</h2>
+        <p>Статьи и объявления от команды клуба.</p>
+      </div>
+      <div class="news-grid" data-news-list></div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">↗</span>Sport Club</a>
+      <p>© 2026 SPORT CLUB. Движение вперёд.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

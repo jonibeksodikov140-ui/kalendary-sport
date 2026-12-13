@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Календарь — SPORT CLUB</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="adsense.js" defer></script>
+</head>
+<body>
+  <header class="shell">
+    <div class="topbar">
+      <a class="brand" href="index.html" aria-label="На главную">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        Sport Club
+      </a>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="index.html#directions">Направления</a>
+        <a href="calendar.html">Календарь</a>
+        <a href="news.html">Новости</a>
+        <a href="index.html#about">О клубе</a>
+        <a href="index.html#contacts">Контакты</a>
+        <button class="account-button" type="button" data-open-admin>Войти</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="calendar-section shell" data-calendar>
+      <div class="calendar-header">
+        <div>
+          <div class="eyebrow">Расписание клуба</div>
+          <h1 data-calendar-title>Календарь</h1>
+        </div>
+        <div class="calendar-controls" aria-label="Управление календарём">
+          <button type="button" data-calendar-prev aria-label="Предыдущий месяц">←</button>
+          <button type="button" class="today-button" data-calendar-today>Сегодня</button>
+          <button type="button" data-calendar-next aria-label="Следующий месяц">→</button>
+        </div>
+      </div>
+
+      <div class="sport-filter" aria-label="Фильтр по виду спорта">
+        <button class="sport-filter-button active" type="button" data-sport-filter="all">Все виды</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="bodibuilding">Бодибилдинг</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="boxing">Бокс</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="fresstayl_wrestling">Вольная борьба</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="gayds_+30">Фитнес 30+</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="grbling">Грэпплинг</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="greco-romanwrestling">Греко-римская борьба</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="kik-boxing">Кикбоксинг</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="MMA">MMA</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="muay-thai">Муай тай</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="taekwando">Таэквондо</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="fitnes">Фитнес</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="futball">Футбол</button>
+        <button class="sport-filter-button" type="button" data-sport-filter="basketball">Баскетбол</button>
+      </div>
+
+      <div class="calendar-layout">
+        <div class="calendar" aria-label="Календарь занятий">
+          <div class="calendar-weekdays" aria-hidden="true">
+            <div>Пн</div>
+            <div>Вт</div>
+            <div>Ср</div>
+            <div>Чт</div>
+            <div>Пт</div>
+            <div>Сб</div>
+            <div>Вс</div>
+          </div>
+          <div class="calendar-grid" data-calendar-grid></div>
+        </div>
+
+        <aside class="calendar-sidebar">
+          <div class="eyebrow">Расписание</div>
+          <h2 data-schedule-date>Выберите день</h2>
+          <div class="schedule-list" data-schedule-list>
+            <p class="schedule-empty">Выберите день в календаре, чтобы увидеть занятия.</p>
+          </div>
+          <div class="eyebrow">Турниры</div>
+          <div class="tournament-list" data-tournament-list></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">↗</span>Sport Club</a>
+      <p>© 2026 SPORT CLUB. Движение вперёд.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
